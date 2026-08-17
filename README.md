@@ -113,7 +113,7 @@ Les opérations supportées sont :
 ## Installation
 
 ```bash
-cd taskflow
+cd taskflow_Rodrigues_Lucas
 npm install
 npm run dev
 ```
