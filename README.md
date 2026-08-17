@@ -1,0 +1,165 @@
+# TaskFlow
+
+TaskFlow est une application React de gestion de tâches, conçue pour illustrer les concepts du cours : state management, hooks personnalisés, contexte, formulaires, API, filtrage, pagination et optimisation React.
+
+## Objectif du projet
+
+L'application permet à un utilisateur de :
+- consulter une liste de tâches
+- ajouter une nouvelle tâche
+- modifier une tâche existante
+- supprimer une tâche
+- marquer une tâche comme terminée ou non
+- filtrer les tâches par statut
+- rechercher dans les tâches en temps réel
+- changer le thème clair/sombre
+- recevoir des notifications de succès ou d'erreur
+
+## Fonctionnalités principales
+
+- CRUD complet sur les tâches
+- Recherche instantanée avec debounce
+- Filtres : toutes, à faire, terminées
+- Statistiques dynamiques
+- Pagination
+- Persistance du thème dans le localStorage
+- Gestion des états de chargement et d'erreur
+- Toasts de notification
+- Détection de la connexion internet
+- Architecture en composants responsables
+
+## Stack technique
+
+- React 19
+- Vite
+- JavaScript
+- CSS personnalisé
+- Context API
+- Hooks personnalisés
+- JSONPlaceholder comme API de démonstration
+- Vitest + Testing Library pour les tests
+
+## Structure du projet
+
+```text
+src/
+├── App.jsx
+├── App.css
+├── main.jsx
+├── components/
+│   ├── FilterBar/
+│   ├── Pagination/
+│   ├── SearchBar/
+│   ├── Stats/
+│   ├── TaskForm/
+│   ├── TaskItem/
+│   ├── TaskList/
+│   └── ThemeToggle/
+├── contexts/
+│   ├── NotificationContext.jsx
+│   └── ThemeContext.jsx
+├── hooks/
+│   ├── useDebounce.js
+│   ├── useFetch.js
+│   ├── useLocalStorage.js
+│   └── useTaskOperations.js
+├── test/
+│   └── setup.js
+└── utils/
+    ├── api.js
+    └── helpers.js
+```
+
+## Architecture choisie
+
+Le projet suit une séparation claire des responsabilités :
+
+- composants : affichage et interactions UI
+- hooks : logique réutilisable (fetch, debounce, localStorage)
+- contexts : données globales comme le thème et les notifications
+- utils/api.js : centralisation des appels HTTP
+- App.jsx : orchestration globale de l’application
+
+Cette organisation permet de garder le code plus lisible, plus testable et plus facile à maintenir.
+
+## Hooks personnalisés
+
+### useFetch
+Gère :
+- chargement
+- données retournées
+- erreurs
+- nettoyage avec AbortController
+
+### useDebounce
+Retarde la recherche pour éviter les recalculs trop fréquents pendant la saisie.
+
+### useLocalStorage
+Persiste les préférences utilisateur comme le thème dans le navigateur.
+
+## API utilisée
+
+Le projet s’appuie sur JSONPlaceholder pour simuler un backend REST.
+
+Les opérations supportées sont :
+- GET /todos
+- GET /todos/{id}
+- POST /todos
+- PUT /todos/{id}
+- DELETE /todos/{id}
+
+> JSONPlaceholder simule les réponses mais ne stocke pas réellement les données persistantes.
+
+## Installation
+
+```bash
+cd taskflow
+npm install
+npm run dev
+```
+
+Puis ouvrez l’URL affichée par Vite dans le navigateur.
+
+## Tests
+
+```bash
+cd taskflow
+npm test
+```
+
+## Build de production
+
+```bash
+cd taskflow
+npm run build
+```
+
+
+## Captures d’écran
+
+Le projet a été conçu en mode clair et en mode sombre.
+
+### Mode clair
+À compléter avec une capture d’écran du rendu final.
+
+### Mode sombre
+À compléter avec une capture d’écran du rendu final.
+
+## Points d’amélioration
+
+Voici quelques pistes pour aller plus loin :
+
+- ajouter une vraie base de données backend (Supabase, Firebase, MongoDB)
+- gérer les tâches avec un state centralisé plus robuste (Redux, Zustand)
+- ajouter une authentification utilisateur
+- gérer les pendants d’édition avec validation plus avancée
+- ajouter une vraie synchronisation avec le mode hors ligne
+- créer une version mobile native ou PWA
+- ajouter des tests plus complets sur les composants principaux
+- utiliser des composants réutilisables pour les boutons et les cartes
+
+## Conclusion
+
+TaskFlow est un projet d’apprentissage complet qui met en pratique les mécanismes fondamentaux de React et les bonnes pratiques de développement front-end moderne.
+
+Il est prêt à être enrichi avec une vraie logique métier, un backend réel et une interface plus avancée.
