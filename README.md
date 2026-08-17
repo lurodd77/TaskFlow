@@ -127,23 +127,31 @@ cd taskflow
 npm test
 ```
 
-## Build de production
-
-```bash
-cd taskflow
-npm run build
-```
 
 
 ## Captures d’écran
 
-Le projet a été conçu en mode clair et en mode sombre.
+Le projet a été conçu en mode clair et en mode sombre et en mode hors ligne.
+
+<img width="1915" height="1077" alt="Capture d’écran 2026-08-17 124353" src="https://github.com/user-attachments/assets/f3697789-ad44-40bf-a025-c10605a43b81" />
+
+
+<img width="1917" height="1077" alt="Capture d’écran 2026-08-17 124239" src="https://github.com/user-attachments/assets/48e8c1ee-7e76-4a12-86aa-9f63ed7ec3f2" />
 
 ### Mode clair
 À compléter avec une capture d’écran du rendu final.
 
+<img width="1917" height="1077" alt="Capture d’écran 2026-08-17 124215" src="https://github.com/user-attachments/assets/d1ef3e36-54d8-4fe7-a9da-694a10e571b1" />
+
+<img width="1917" height="1077" alt="Capture d’écran 2026-08-17 124258" src="https://github.com/user-attachments/assets/5ef45ce6-7e96-435f-b1df-087574761764" />
+
+
+
 ### Mode sombre
 À compléter avec une capture d’écran du rendu final.
+
+<img width="1885" height="921" alt="Capture d’écran 2026-08-17 124320" src="https://github.com/user-attachments/assets/9800d1bc-7e5a-41c1-ba21-38c05fc89566" />
+
 
 ## Points d’amélioration
 
@@ -158,8 +166,4 @@ Voici quelques pistes pour aller plus loin :
 - ajouter des tests plus complets sur les composants principaux
 - utiliser des composants réutilisables pour les boutons et les cartes
 
-## Conclusion
 
-TaskFlow est un projet d’apprentissage complet qui met en pratique les mécanismes fondamentaux de React et les bonnes pratiques de développement front-end moderne.
-
-Il est prêt à être enrichi avec une vraie logique métier, un backend réel et une interface plus avancée.
