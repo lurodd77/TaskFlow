@@ -158,9 +158,7 @@ Le projet a été conçu en mode clair et en mode sombre et en mode hors ligne.
 Voici quelques pistes pour aller plus loin :
 
 - ajouter une vraie base de données backend (Supabase, Firebase, MongoDB)
-- gérer les tâches avec un state centralisé plus robuste (Redux, Zustand)
 - ajouter une authentification utilisateur
-- gérer les pendants d’édition avec validation plus avancée
 - ajouter une vraie synchronisation avec le mode hors ligne
 - créer une version mobile native ou PWA
 - ajouter des tests plus complets sur les composants principaux
